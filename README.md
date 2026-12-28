@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/ofir-halfin.png" alt="Ofir Halfin — Security Operations Engineer, Detection Engineering" width="100%">
+  <img src="./assets/ofir-halfin.png" alt="Ofir Halfin - Security Operations Engineer, Detection Engineering" width="100%">
 </p><h1 align="center">Google SecOps × YARA-L 2.0</h1><p align="center">
   <a href="https://docs.cloud.google.com/chronicle/docs"><img alt="Google SecOps" src="https://img.shields.io/badge/Google%20SecOps-C87A3B?style=for-the-badge&amp;logo=googlecloud&amp;logoColor=white"></a>
   <a href="https://docs.cloud.google.com/chronicle/docs/yara-l/getting-started"><img alt="YARA-L 2.0" src="https://img.shields.io/badge/YARA--L%202.0-C87A3B?style=for-the-badge"></a>
@@ -39,7 +39,7 @@ Google SecOps engineering
       MITRE ATT&amp;CK mapping, rule validation and identification of telemetry or detection gaps.
     </td>
   </tr>
-</table>YARA-L 2.0 — Detection pattern
+</table>YARA-L 2.0 - Detection pattern
 An illustrative lab rule that identifies a burst of failed authentication events in a ten-minute window. Example only, not production detection logic.
 rule lab_failed_login_burst {
   meta:
